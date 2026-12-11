@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-chrono = "=0.4.19"
+chrono = "=0.4.20"
 smallvec = "1.6.0"
