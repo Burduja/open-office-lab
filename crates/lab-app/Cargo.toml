@@ -1,0 +1,10 @@
+[package]
+name = "lab-app"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+lab-legacy = { path = "../lab-legacy" }
+chrono = "=0.4.19"
+smallvec = "=1.6.0"

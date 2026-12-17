@@ -1,0 +1,94 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T09:00:00Z",
+    "component": {
+      "bom-ref": "lab-partial",
+      "type": "application",
+      "name": "lab-partial"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:cargo/chrono@0.4.19",
+      "type": "library",
+      "name": "chrono",
+      "version": "0.4.19",
+      "purl": "pkg:cargo/chrono@0.4.19"
+    },
+    {
+      "bom-ref": "pkg:cargo/time@0.1.45",
+      "type": "library",
+      "name": "time",
+      "version": "0.1.45",
+      "purl": "pkg:cargo/time@0.1.45"
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam@0.7.3",
+      "type": "library",
+      "name": "crossbeam",
+      "version": "0.7.3",
+      "purl": "pkg:cargo/crossbeam@0.7.3"
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-utils@0.7.2",
+      "type": "library",
+      "name": "crossbeam-utils",
+      "version": "0.7.2",
+      "purl": "pkg:cargo/crossbeam-utils@0.7.2"
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-utils@0.6.6",
+      "type": "library",
+      "name": "crossbeam-utils",
+      "version": "0.6.6",
+      "purl": "pkg:cargo/crossbeam-utils@0.6.6"
+    },
+    {
+      "bom-ref": "pkg:cargo/lock_api@0.3.4",
+      "type": "library",
+      "name": "lock_api",
+      "version": "0.3.4",
+      "purl": "pkg:cargo/lock_api@0.3.4"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "lab-partial",
+      "dependsOn": [
+        "pkg:cargo/chrono@0.4.19",
+        "pkg:cargo/crossbeam@0.7.3"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/chrono@0.4.19",
+      "dependsOn": [
+        "pkg:cargo/time@0.1.45"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/crossbeam@0.7.3",
+      "dependsOn": [
+        "pkg:cargo/crossbeam-utils@0.7.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/time@0.1.45",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-utils@0.7.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-utils@0.6.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/lock_api@0.3.4",
+      "dependsOn": []
+    }
+  ]
+}

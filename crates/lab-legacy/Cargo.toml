@@ -1,0 +1,8 @@
+[package]
+name = "lab-legacy"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+crossbeam = "=0.7.3"
+rayon-core = "=1.5.0"

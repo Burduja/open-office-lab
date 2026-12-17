@@ -1,0 +1,502 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T09:00:00Z",
+    "component": {
+      "bom-ref": "lab-long-chain",
+      "type": "application",
+      "name": "lab-long-chain"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-01@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-01",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-01@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-02@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-02",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-02@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-03@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-03",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-03@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-04@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-04",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-04@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-05@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-05",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-05@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-06@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-06",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-06@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-07@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-07",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-07@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-08@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-08",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-08@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-09@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-09",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-09@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-10@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-10",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-10@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-11@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-11",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-11@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-12@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-12",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-12@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-13@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-13",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-13@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-14@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-14",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-14@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-15@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-15",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-15@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-16@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-16",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-16@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-17@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-17",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-17@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-18@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-18",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-18@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-19@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-19",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-19@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-20@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-20",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-20@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-21@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-21",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-21@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-22@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-22",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-22@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-23@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-23",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-23@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-24@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-24",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-24@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-25@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-25",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-25@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-26@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-26",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-26@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-27@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-27",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-27@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-28@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-28",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-28@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-29@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-29",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-29@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-30@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-30",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-30@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-31@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-31",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-31@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-32@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-32",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-32@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-33@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-33",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-33@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-34@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-34",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-34@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-35@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-35",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-35@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/p4s-lab-hop-36@1.0.0",
+      "type": "library",
+      "name": "p4s-lab-hop-36",
+      "version": "1.0.0",
+      "purl": "pkg:cargo/p4s-lab-hop-36@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/time@0.1.45",
+      "type": "library",
+      "name": "time",
+      "version": "0.1.45",
+      "purl": "pkg:cargo/time@0.1.45"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "lab-long-chain",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-01@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-01@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-02@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-02@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-03@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-03@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-04@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-04@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-05@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-05@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-06@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-06@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-07@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-07@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-08@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-08@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-09@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-09@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-10@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-10@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-11@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-11@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-12@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-12@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-13@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-13@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-14@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-14@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-15@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-15@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-16@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-16@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-17@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-17@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-18@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-18@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-19@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-19@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-20@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-20@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-21@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-21@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-22@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-22@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-23@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-23@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-24@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-24@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-25@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-25@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-26@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-26@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-27@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-27@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-28@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-28@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-29@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-29@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-30@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-30@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-31@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-31@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-32@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-32@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-33@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-33@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-34@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-34@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-35@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-35@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/p4s-lab-hop-36@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/p4s-lab-hop-36@1.0.0",
+      "dependsOn": [
+        "pkg:cargo/time@0.1.45"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/time@0.1.45",
+      "dependsOn": []
+    }
+  ]
+}
