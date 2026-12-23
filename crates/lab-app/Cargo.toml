@@ -6,5 +6,5 @@ edition = "2021"
 [dependencies]
 lab-core = { path = "../lab-core" }
 lab-legacy = { path = "../lab-legacy" }
-chrono = "=0.4.19"
+chrono = "=0.4.20"
 smallvec = "=1.6.0"
